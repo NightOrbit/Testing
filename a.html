@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#05030b">
+<title>About Gyidi Bazar | NightOrbit</title>
+<meta name="description" content="Discover Gyidi Bazar by NightOrbit: earning, partner brands, gaming events, characters, privacy and terms.">
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --bg: #05030b;
+    --panel: rgba(19, 14, 32, .72);
+    --purple: #9b6bff;
+    --pink: #ed55dc;
+    --cyan: #25d8e8;
+    --white: #f8f7ff;
+    --muted: #aaa5bb;
+    --line: rgba(255, 255, 255, .1);
+    --glow: 0 0 55px rgba(155, 107, 255, .22);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: Outfit, sans-serif;
+    color: var(--white);
+    background: var(--bg);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+body:before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    background: radial-gradient(ellipse at 12% 8%, rgba(128, 74, 255, .2), transparent 36%),
+        radial-gradient(ellipse at 88% 26%, rgba(226, 63, 209, .13), transparent 34%),
+        radial-gradient(ellipse at 50% 95%, rgba(14, 178, 211, .1), transparent 38%);
+}
+
+body:after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    opacity: .16;
+    pointer-events: none;
+    background-image: linear-gradient(rgba(255, 255, 255, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, .035) 1px, transparent 1px);
+    background-size: 54px 54px;
+    mask-image: linear-gradient(to bottom, black, transparent 85%);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.wrap {
+    width: min(1160px, calc(100% - 44px));
+    margin: auto;
+}
+
+header {
+    position: fixed;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: rgba(5, 3, 11, .72);
+    backdrop-filter: blur(22px);
+    border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.nav {
+    height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font: 700 20px "Space Grotesk";
+    letter-spacing: -.5px;
+}
+
+.brand-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, var(--purple), var(--pink) 58%, var(--cyan));
+    box-shadow: 0 0 30px #9b6bff55;
+    font-size: 14px;
+}
+
+.brand small {
+    display: block;
+    color: var(--cyan);
+    font: 600 9px Outfit;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.navlinks {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    color: #c3bdd1;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.navlinks a {
+    transition: .25s;
+}
+
+.navlinks a:hover {
+    color: white;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 12px 21px;
+    border-radius: 999px;
+    font: 700 13px Outfit;
+    letter-spacing: .2px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform .3s, box-shadow .3s, border-color .3s, background .3s;
+    overflow: hidden;
+}
+
+.btn:before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    transform: translateX(-120%) skewX(-20deg);
+    background: linear-gradient(90deg, transparent, #ffffff55, transparent);
+    transition: transform .7s;
+}
+
+.btn:hover:before {
+    transform: translateX(120%) skewX(-20deg);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.primary {
+    background: linear-gradient(115deg, #8053f5, #c14be9 55%, #e85bc2);
+    box-shadow: 0 10px 35px #9b6bff3d;
+    color: white;
+}
+
+.primary:hover {
+    box-shadow: 0 14px 42px #a65cff75;
+}
+
+.ghost {
+    border-color: #ffffff24;
+    background: #ffffff08;
+    color: #f8f7ff;
+    backdrop-filter: blur(12px);
+}
+
+.ghost:hover {
+    border-color: #b58cff88;
+    background: #ffffff12;
+}
+
+.menu {
+    display: none;
+    background: #ffffff0c;
+    border: 1px solid var(--line);
+    color: white;
+    border-radius: 12px;
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+}
+
+.hero {
+    min-height: 720px;
+    padding: 160px 0 90px;
+    display: grid;
+    align-items: center;
+    position: relative;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    border: 1px solid #a47aff4d;
+    border-radius: 99px;
+    background: #9b6bff12;
+    color: #d9c9ff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.pulse {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #48e6c0;
+    box-shadow: 0 0 15px #48e6c0;
+    animation: pulse 1.8s infinite;
+}
+
+h1, h2, h3 {
+    font-family: "Space Grotesk", sans-serif;
+    line-height: 1.12;
+    letter-spacing: -1.6px;
+}
+
+h1 {
+    font-size: clamp(48px, 6.3vw, 78px);
+    margin: 24px 0 22px;
+}
+
+.gradient {
+    background: linear-gradient(100deg, #fff 5%, #c4a7ff 42%, #ff9ae9 72%, #73edee);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.lead {
+    font-size: 17px;
+    color: #bcb6ca;
+    max-width: 620px;
+    line-height: 1.85;
+}
+
+.hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 32px;
+}
+
+.hero-note {
+    margin-top: 25px;
+    color: #777186;
+    font-size: 11px;
+    letter-spacing: .5px;
+}
+
+.visual {
+    position: relative;
+    min-height: 460px;
+    display: grid;
+    place-items: center;
+}
+
+.orbit {
+    position: absolute;
+    width: 390px;
+    height: 390px;
+    border: 1px solid #a78aff25;
+    border-radius: 50%;
+    animation: spin 28s linear infinite;
+}
+
+.orbit:before, .orbit:after {
+    content: "";
+    position: absolute;
+    border: 1px solid #31d6e733;
+    border-radius: 50%;
+    inset: 35px;
+}
+
+.orbit:after {
+    inset: 78px;
+    border-color: #e75bdf33;
+}
+
+.core {
+    width: min(330px, 80vw);
+    aspect-ratio: 1;
+    border-radius: 38px;
+    border: 1px solid #ffffff25;
+    background: linear-gradient(145deg, #ffffff17, #ffffff04);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 30px 100px #0009, var(--glow), inset 0 1px #ffffff28;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    transform: rotate(-5deg);
+    animation: float 6s ease-in-out infinite;
+}
+
+.core-logo {
+    width: 88px;
+    height: 88px;
+    border-radius: 28px;
+    display: grid;
+    place-items: center;
+    font: 800 27px "Space Grotesk";
+    background: linear-gradient(135deg, var(--purple), var(--pink), var(--cyan));
+    box-shadow: 0 0 60px #a66bff75;
+}
+
+.core strong {
+    font: 700 24px "Space Grotesk";
+    margin-top: 20px;
+}
+
+.core span {
+    color: #aaa1bd;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+}
+
+.float-card {
+    position: absolute;
+    padding: 14px 17px;
+    border: 1px solid #ffffff20;
+    border-radius: 16px;
+    background: #100c1dcc;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 15px 50px #0008;
+    font-size: 12px;
+    animation: float 5s ease-in-out infinite;
+}
+
+.float-card b {
+    display: block;
+    font: 700 17px "Space Grotesk";
+    color: #fff;
+}
+
+.float-card small {
+    color: #aaa2b9;
+}
+
+.fc1 {
+    top: 50px;
+    right: -4px;
+}
+
+.fc2 {
+    bottom: 55px;
+    left: -8px;
+    animation-delay: -2s;
+}
+
+.fc3 {
+    bottom: 15px;
+    right: 15px;
+    animation-delay: -3.5s;
+}
+
+.section {
+    padding: 105px 0;
+    position: relative;
+}
+
+.section-head {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 52px;
+}
+
+.kicker {
+    color: var(--cyan);
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+h2 {
+    font-size: clamp(34px, 4.5vw, 52px);
+    margin: 13px 0 16px;
+}
+
+.section-head p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-top: -15px;
+}
+
+.stat, .card, .legal-card {
+    border: 1px solid var(--line);
+    background: linear-gradient(145deg, #ffffff0d, #ffffff04);
+    border-radius: 22px;
+    backdrop-filter: blur(14px);
+    box-shadow: 0 15px 45px #0003;
+}
+
+.stat {
+    padding: 24px;
+    text-align: center;
+    transition: .35s;
+}
+
+.stat:hover, .card:hover {
+    transform: translateY(-7px);
+    border-color: #a77cff70;
+    box-shadow: var(--glow);
+}
+
+.stat b {
+    font: 700 32px "Space Grotesk";
+    background: linear-gradient(90deg, #fff, #c39cff);
+    color: transparent;
+    background-clip: text;
+}
+
+.stat span {
+    display: block;
+    color: #aaa3b6;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    padding: 28px;
+    transition: transform .35s, border-color .35s, box-shadow .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+.card:before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    right: -80px;
+    top: -80px;
+    background: #9b6bff20;
+    filter: blur(30px);
+    border-radius: 50%;
+}
+
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    background: linear-gradient(135deg, #9b6bff32, #25d8e81b);
+    border: 1px solid #ffffff18;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 20px;
+    letter-spacing: -.5px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #aaa4b8;
+    line-height: 1.8;
+}
+
+.story {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.story-panel {
+    min-height: 360px;
+    border-radius: 28px;
+    border: 1px solid #ffffff18;
+    background: radial-gradient(circle at 30% 30%, #9b6bff3b, transparent 50%),
+        linear-gradient(145deg, #171027, #080610);
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.story-panel:before {
+    content: "";
+    position: absolute;
+    width: 270px;
+    height: 270px;
+    border: 1px solid #bca0ff45;
+    border-radius: 50%;
+    box-shadow: 0 0 80px #9b6bff25;
+    animation: spin 35s linear infinite;
+}
+
+.story-panel .bigmark {
+    font: 800 64px "Space Grotesk";
+    background: linear-gradient(120deg, #fff, #b58aff, #54e6e6);
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 45px #9b6bff40;
+}
+
+.story-copy p {
+    color: #b5aec2;
+    margin: 17px 0;
+    font-size: 14px;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 23px;
+}
+
+.chip {
+    font-size: 11px;
+    color: #d6c8f4;
+    border: 1px solid #a47aff3d;
+    background: #9b6bff12;
+    border-radius: 99px;
+    padding: 8px 12px;
+}
+
+.legal-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+
+.legal-card {
+    padding: clamp(24px, 4vw, 42px);
+    margin: 18px auto;
+    max-width: 940px;
+    scroll-margin-top: 110px;
+}
+
+.legal-card h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.legal-card h4 {
+    font-size: 15px;
+    margin: 23px 0 7px;
+    color: #e8ddff;
+}
+
+.legal-card p, .legal-card li {
+    font-size: 13px;
+    color: #aaa4b8;
+    line-height: 1.85;
+}
+
+.legal-card ul {
+    padding-left: 20px;
+    margin-top: 8px;
+}
+
+.notice {
+    border-left: 3px solid var(--cyan);
+    padding: 13px 17px;
+    background: #25d8e80b;
+    border-radius: 0 12px 12px 0;
+    margin: 18px 0;
+    color: #c8c2d3;
+    font-size: 12px;
+}
+
+.cta {
+    padding: 55px 35px;
+    text-align: center;
+    border: 1px solid #a77cff42;
+    border-radius: 30px;
+    background: radial-gradient(ellipse at 50% 0%, #9b6bff2c, transparent 65%), #ffffff07;
+    box-shadow: var(--glow);
+}
+
+.cta p {
+    color: #aaa4b8;
+    margin: 13px auto 25px;
+    max-width: 580px;
+    font-size: 14px;
+}
+
+footer {
+    padding: 35px 0;
+    border-top: 1px solid var(--line);
+    color: #827b90;
+    font-size: 11px;
+}
+
+.foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footlinks {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.footlinks a:hover {
+    color: white;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .85s cubic-bezier(.2, .8, .2, 1), transform .85s cubic-bezier(.2, .8, .2, 1);
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.delay1 {
+    transition-delay: .12s;
+}
+
+.delay2 {
+    transition-delay: .24s;
+}
+
+.delay3 {
+    transition-delay: .36s;
+}
+
+.progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 2px;
+    width: 0;
+    background: linear-gradient(90deg, var(--purple), var(--pink), var(--cyan));
+    z-index: 200;
+    box-shadow: 0 0 12px var(--purple);
+}
+
+#topBtn {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #ffffff25;
+    background: #171027dd;
+    color: white;
+    font-size: 18px;
+    opacity: 0;
+    pointer-events: none;
+    transition: .3s;
+    z-index: 80;
+    cursor: pointer;
+}
+
+#topBtn.visible {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+@keyframes pulse {
+    50% {
+        opacity: .4;
+        box-shadow: 0 0 3px #48e6c0;
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-14px) rotate(-3deg);
+    }
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 900px) {
+    .navlinks {
+        display: none;
+    }
+    .menu {
+        display: block;
+    }
+    .navlinks.open {
+        display: flex;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        right: 0;
+        padding: 22px;
+        background: #090612f5;
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        gap: 18px;
+    }
+    .hero-grid, .story {
+        grid-template-columns: 1fr;
+    }
+    .hero {
+        padding-top: 135px;
+    }
+    .visual {
+        min-height: 410px;
+    }
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wrap {
+        width: min(100% - 30px, 1160px);
+    }
+    .nav {
+        height: 70px;
+    }
+    .brand {
+        font-size: 17px;
+    }
+    .brand-mark {
+        width: 38px;
+        height: 38px;
+    }
+    .actions .ghost {
+        display: none;
+    }
+    .actions .btn {
+        padding: 10px 14px;
+        font-size: 11px;
+    }
+    .hero {
+        padding: 125px 0 65px;
+        min-height: auto;
+    }
+    .hero-grid {
+        gap: 10px;
+    }
+    h1 {
+        font-size: 47px;
+    }
+    .lead {
+        font-size: 14px;
+    }
+    .visual {
+        min-height: 350px;
+    }
+    .orbit {
+        width: 290px;
+        height: 290px;
+    }
+    .core {
+        width: 245px;
+        border-radius: 30px;
+    }
+    .fc1 {
+        right: 0;
+        top: 25px;
+    }
+    .fc2 {
+        left: 0;
+        bottom: 45px;
+    }
+    .fc3 {
+        right: 0;
+        bottom: 0;
+    }
+    .section {
+        padding: 75px 0;
+    }
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .stat {
+        padding: 18px 10px;
+    }
+    .stat b {
+        font-size: 27px;
+    }
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        padding: 23px;
+    }
+    .story-panel {
+        min-height: 270px;
+    }
+    .bigmark {
+        font-size: 48px !important;
+    }
+    .cta {
+        padding: 38px 20px;
+    }
+    .foot {
+        justify-content: center;
+        text-align: center;
+    }
+    .footlinks {
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *:before, *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header>
+    <div class="wrap nav">
+        <a class="brand" href="index.html">
+            <span class="brand-mark">GB</span>
+            <span>Gyidi Bazar<small>by NightOrbit</small></span>
+        </a>
+        <nav class="navlinks" id="navlinks">
+            <a href="#story">Our Story</a>
+            <a href="#ecosystem">Ecosystem</a>
+            <a href="#events">Events</a>
+            <a href="#privacy">Privacy</a>
+            <a href="#terms">Terms</a>
+        </nav>
+        <div class="actions">
+            <a class="btn ghost" href="login.html">Sign In</a>
+            <a class="btn primary" href="signup.html">Get Started <span>↗</span></a>
+            <button class="menu" id="menu" aria-label="Open navigation">☰</button>
+        </div>
+    </div>
+</header>
+<main>
+    <section class="hero">
+        <div class="wrap hero-grid">
+            <div class="reveal show">
+                <div class="eyebrow"><span class="pulse"></span> THE GYIDI BAZAR STORY</div>
+                <h1>One ecosystem.<br><span class="gradient">More possibility.</span></h1>
+                <p class="lead">Gyidi Bazar brings daily earning, partner brands, gaming events and connected digital tools together in one experience. Built by NightOrbit, it is designed to make discovering and using digital opportunities simple, fair and fun.</p>
+                <div class="hero-cta">
+                    <a class="btn primary" href="#story">Discover Our Story <span>→</span></a>
+                    <a class="btn ghost" href="#ecosystem">Explore the Ecosystem</a>
+                </div>
+                <div class="hero-note">A DIGITAL EARNING ECOSYSTEM · PKR & USD EXPERIENCE</div>
+            </div>
+            <div class="visual reveal delay1">
+                <div class="orbit"></div>
+                <div class="core">
+                    <div class="core-logo">GB</div>
+                    <strong>Gyidi Bazar</strong>
+                    <span>Digital Earning Platform</span>
+                </div>
+                <div class="float-card fc1"><b>300+ brands</b><small>Partner ecosystem · as stated on platform</small></div>
+                <div class="float-card fc2"><b>PKR + USD</b><small>Multi-currency earning experience</small></div>
+                <div class="float-card fc3"><b>NightOrbit</b><small>Built with a bigger vision</small></div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="story">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="kicker">WHO WE ARE</div>
+                <h2>Technology with <span class="gradient">purpose.</span></h2>
+                <p>Our goal is to bring useful digital experiences into one connected destination.</p>
+            </div>
+            <div class="story">
+                <div class="story-panel reveal"><div class="bigmark">NIGHTORBIT</div></div>
+                <div class="story-copy reveal delay1">
+                    <div class="kicker">OUR STORY</div>
+                    <h2>Built to connect<br><span class="gradient">opportunities.</span></h2>
+                    <p>Gyidi Bazar is a digital earning and entertainment platform by NightOrbit. Members earn Coins through daily tasks and referrals, discover trusted partner brands, play in live gaming events with their own character, and use NightOrbit’s in-house digital tools, all from one account.</p>
+                    <p>We believe digital products should be easier to explore, easier to understand and built around a clear user journey, with transparent rules and fair play for everyone.</p>
+                    <div class="chips">
+                        <span class="chip">Digital ecosystem</span>
+                        <span class="chip">Partner brands</span>
+                        <span class="chip">Referral features</span>
+                        <span class="chip">Connected tools</span>
+                        <span class="chip">Gaming events</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="ecosystem">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="kicker">THE ECOSYSTEM</div>
+                <h2>Many experiences.<br><span class="gradient">One destination.</span></h2>
+                <p>Explore the main types of experiences described across the Gyidi Bazar platform.</p>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="icon">🛍️</div>
+                    <h3>Partner Brands</h3>
+                    <p>Discover shopping, fashion, entertainment, food and software brands through referral links. Purchases are made directly with each partner.</p>
+                </article>
+                <article class="card reveal delay1">
+                    <div class="icon">🎯</div>
+                    <h3>Daily Rewards</h3>
+                    <p>Earn Coins with a login streak, ads, reading tasks, a daily quiz, the Luck Wheel and a daily scratch card, all with a daily earning goal.</p>
+                </article>
+                <article class="card reveal delay2">
+                    <div class="icon">🤝</div>
+                    <h3>Referrals</h3>
+                    <p>Invite friends with your personal link and earn Coins for every friend, plus a bonus for each group of five. Review the current rewards inside your account.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="icon">🧰</div>
+                    <h3>Digital Tools</h3>
+                    <p>Use in-house NightOrbit platforms and tools that are built, operated and supported by our own team.</p>
+                </article>
+                <article class="card reveal delay1">
+                    <div class="icon">💸</div>
+                    <h3>Wallet &amp; Withdrawals</h3>
+                    <p>Request withdrawals in PKR or USD via JazzCash or bank account, protected by OTP verification and review. Minimums and rates are shown in the app.</p>
+                </article>
+                <article class="card reveal delay2">
+                    <div class="icon">🛡️</div>
+                    <h3>Account &amp; Safety</h3>
+                    <p>Profile, Help Center and fair-play protection help keep your account and the community safe, with clear warnings before any restriction.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="events">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="kicker">GAMING EVENTS</div>
+                <h2>Compete. Customise. <span class="gradient">Climb the ranks.</span></h2>
+                <p>Gyidi Bazar Events are entertainment arenas where players join timed rounds, build a character and climb the leaderboards. Everything below happens inside the platform and uses Coins.</p>
+            </div>
+            <div class="cards">
+                <article class="card reveal">
+                    <div class="icon">🏟️</div>
+                    <h3>Event Arenas</h3>
+                    <p>Join an arena when the countdown reaches zero. Entry closes when the timer ends. Times are shown in Pakistan Standard Time (PKT). Some arenas have a Coin entry fee, and Coins you win are added to your wallet.</p>
+                </article>
+                <article class="card reveal delay1">
+                    <div class="icon">🪪</div>
+                    <h3>Event Profile</h3>
+                    <p>You get a separate Player ID that is used only inside events and is not your account ID. Choose a nickname (the first change is free, later changes cost Coins), a profile picture from your characters and a background colour.</p>
+                </article>
+                <article class="card reveal delay2">
+                    <div class="icon">🧑‍🎤</div>
+                    <h3>Characters</h3>
+                    <p>Pick from 13 characters: 7 boys and 6 girls, each with their own look. More characters unlock as your level grows.</p>
+                </article>
+                <article class="card reveal">
+                    <div class="icon">👗</div>
+                    <h3>Dress Up</h3>
+                    <p>Style your character with hair styles and colours, skin tones, eyes, mouth, face paint, glasses, hats, shirts, jackets, pants, shoes, neck and wrist items. Save your look, shuffle ideas or reset anytime.</p>
+                </article>
+                <article class="card reveal delay1">
+                    <div class="icon">🛒</div>
+                    <h3>Event Store</h3>
+                    <p>Buy characters, outfits and accessories with Coins. Prices are shown on every item and owned items are marked. Some items may be reserved for higher levels or VIP members.</p>
+                </article>
+                <article class="card reveal delay2">
+                    <div class="icon">🏆</div>
+                    <h3>Rankings, Winners &amp; Friends</h3>
+                    <p>Compare yourself on city, country and world leaderboards, see the winners list, and add friends to view their profile cards.</p>
+                </article>
+            </div>
+            <div class="legal-card reveal" style="padding:30px;margin-top:22px">
+                <div class="kicker">MEET THE CHARACTERS</div>
+                <h3>13 characters, unlocked by level</h3>
+                <p><strong>Level 1:</strong> Arlo, Zane, Luna and Aria are available from the start.</p>
+                <div class="chips">
+                    <span class="chip">Kai · Lv 5</span><span class="chip">Rex · Lv 8</span><span class="chip">Niko · Lv 12</span><span class="chip">Dax · Lv 16</span><span class="chip">Milo · Lv 20</span>
+                    <span class="chip">Zoya · Lv 5</span><span class="chip">Mira · Lv 8</span><span class="chip">Sana · Lv 12</span><span class="chip">Ivy · Lv 16</span>
+                </div>
+                <p style="margin-top:16px"><strong>Profile picture backgrounds:</strong> Violet (Lv 1), Ocean (Lv 3), Rose (Lv 6), Forest (Lv 10), Gold (Lv 15) and Midnight (Lv 20).</p>
+                <div class="notice">Events are for entertainment and winning is never guaranteed. Entry fees, nickname changes, characters, outfits and other virtual items are non-refundable and have no cash value. See the <a href="terms.html" style="color:#c6a7ff">Terms &amp; Conditions</a> for details. Unlock levels and prices shown in the app always apply.</div>
+            </div>
+        </div>
+    </section>
+    <section class="section">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="kicker">PLATFORM SNAPSHOT</div>
+                <h2>A connected <span class="gradient">digital hub.</span></h2>
+                <p>Figures below are reproduced from the existing Gyidi Bazar website copy and are not independently audited on this page.</p>
+            </div>
+            <div class="stats">
+                <div class="stat reveal"><b>12+</b><span>Countries · website-stated</span></div>
+                <div class="stat reveal delay1"><b>300+</b><span>Global brands · website-stated</span></div>
+                <div class="stat reveal delay2"><b>50K+</b><span>Active users · website-stated</span></div>
+                <div class="stat reveal delay3"><b>5.9M+</b><span>Coins earned · website-stated</span></div>
+            </div>
+        </div>
+    </section>
+    <section class="section" id="legal">
+        <div class="wrap">
+            <div class="section-head reveal">
+                <div class="kicker">IMPORTANT INFORMATION</div>
+                <h2>Clear rules. <span class="gradient">Respectful use.</span></h2>
+                <p>Your privacy and trust matter to us. Below is a short summary of how Gyidi Bazar handles your information and the rules for using the platform. The full documents contain all the details and take priority.</p>
+            </div>
+            <div class="legal-nav reveal">
+                <a class="btn ghost" href="#privacy">Privacy Policy ↓</a>
+                <a class="btn ghost" href="#terms">Terms & Conditions ↓</a>
+            </div>
+            <article class="legal-card reveal" id="privacy">
+                <div class="kicker">YOUR INFORMATION</div>
+                <h3>Privacy Policy</h3>
+                <p>A short summary. Effective 5 December 2026. The full Privacy Policy explains everything in detail.</p>
+                <ul>
+                    <li><strong>What we collect:</strong> account details (name or username, email), wallet and activity records, device and browser details, IP-based location (city, country, time zone), optional GPS, your event profile and any purchase-proof screenshots you submit.</li>
+                    <li><strong>Why:</strong> to run your account, rewards, withdrawals and events, and to keep the platform secure and fair.</li>
+                    <li><strong>Security monitoring:</strong> if suspicious activity or an attack is detected, we may keep your IP, device and location details as evidence. We do not record what you type or your passwords.</li>
+                    <li><strong>Sharing:</strong> we never sell your personal information. It is shared only with service providers (such as Firebase, EmailJS and IP-location services), payout channels and authorities when the law requires.</li>
+                    <li><strong>Your rights:</strong> you can ask to access, correct or delete your data at <a href="mailto:nightorbit.official@gmail.com" style="color:#c6a7ff">nightorbit.official@gmail.com</a>. Never send passwords or OTPs.</li>
+                </ul>
+                <div class="hero-cta" style="margin-top:20px">
+                    <a class="btn primary" href="privacy.html">More <span>→</span></a>
+                </div>
+            </article>
+            <article class="legal-card reveal" id="terms">
+                <div class="kicker">PLATFORM GUIDELINES</div>
+                <h3>Terms &amp; Conditions</h3>
+                <p>A short summary. Effective 5 December 2026. By using Gyidi Bazar you agree to the full Terms &amp; Conditions.</p>
+                <ul>
+                    <li><strong>Accounts:</strong> you must be 18 or older, keep one account per person and keep your password and OTPs private.</li>
+                    <li><strong>Coins and withdrawals:</strong> Coins are reward units, not money. Withdrawals (minimum 50,000 Coins, via JazzCash or bank in PKR or USD) are paid after verification and review.</li>
+                    <li><strong>Events:</strong> events are for entertainment, and winning is not guaranteed. Event entry fees, nickname changes, characters, outfits and other items are non-refundable.</li>
+                    <li><strong>Partner platforms:</strong> we only provide referral links. Anything you buy from a partner is between you and that partner. We are not responsible for it and cannot refund it, so purchase only from platforms you trust.</li>
+                    <li><strong>Our own tools:</strong> in-house tools and platforms operated by NightOrbit are our responsibility.</li>
+                    <li><strong>Fair play:</strong> bots, multiple accounts, fake or duplicate screenshots and ad skipping can lead to warnings, freezes or bans.</li>
+                </ul>
+                <div class="hero-cta" style="margin-top:20px">
+                    <a class="btn primary" href="terms.html">More <span>→</span></a>
+                </div>
+            </article>
+        </div>
+    </section>
+    <section class="section">
+        <div class="wrap">
+            <div class="cta reveal">
+                <div class="kicker">YOUR NEXT STEP</div>
+                <h2>Explore what's <span class="gradient">possible.</span></h2>
+                <p>Visit Gyidi Bazar and explore the platform experience, available activities and connected digital ecosystem.</p>
+                <div class="hero-cta" style="justify-content:center">
+                    <a class="btn primary" href="signup.html">Create Your Account ↗</a>
+                    <a class="btn ghost" href="index.html">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer>
+    <div class="wrap foot">
+        <div>© 2022–2026 Gyidi Bazar · NightOrbit (Gyidi) Tech All rights reserved.</div>
+        <div class="footlinks">
+            <a href="#story">About</a>
+            <a href="#events">Events</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+            <a href="help.html">Help</a>
+            <a href="mailto:nightorbit.official@gmail.com">Contact</a>
+        </div>
+    </div>
+</footer>
+<button id="topBtn" aria-label="Back to top">↑</button>
+<script>
+(() => {
+    const nav = document.getElementById('navlinks'), menu = document.getElementById('menu');
+    menu.addEventListener('click', () => {
+        nav.classList.toggle('open');
+        menu.textContent = nav.classList.contains('open') ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        menu.textContent = '☰';
+    }));
+
+    const items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+            }
+        }), { threshold: .12, rootMargin: '0px 0px -35px 0px' });
+        items.forEach(el => observer.observe(el));
+    } else {
+        items.forEach(el => el.classList.add('show'));
+    }
+
+    const progress = document.getElementById('progress'), topBtn = document.getElementById('topBtn');
+    const update = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        progress.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+        topBtn.classList.toggle('visible', scrollY > 500);
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+    topBtn.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+})();
+</script>
+</body>
+</html>
